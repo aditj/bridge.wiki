@@ -1,6 +1,17 @@
 Heroku 
-Problems with deploying on heroku:
-Port not being found (H10 error) 
-Likely causes: 
-1. Create React App configuring the port 
-2. PORT Environment variable not available
+Problems with deploying on Heroku:
+1. Port not being found (H10 error) <br>
+  Likely causes: 
+  * Create React App configuring the port 
+  * PORT Environment variable not available
+
+***
+Github Pages<br>
+Advantages:
+<br>
+- Very Quick and Easy to deploy
+- Easy for debugging
+<br>
+Problems:
+<br>
+1. A static website instead of the server needed for multiplayer functionality 
