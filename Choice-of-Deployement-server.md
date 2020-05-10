@@ -4,6 +4,7 @@ Problems with deploying on Heroku:
   Likely causes: 
   * Create React App configuring the port 
   * PORT Environment variable not available
+Solution found: https://create-react-app.dev/docs/deployment/
 
 ***
 Github Pages<br>
