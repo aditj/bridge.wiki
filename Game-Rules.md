@@ -23,12 +23,12 @@ The game is played with a subset of the cards from two standard 52 deck cards. T
 are A,9,10,J,Q,K of every suit. Thus the total cards is play is 6x4x2. (Additionally, the pips 7 and 8 can be added when there are 8 players) After shuffling, each player gets 8 cards. The value
 of each card is as follows;
 
- J    3 point
- 9    2 point
- A    1 point
- 10   1 point
- K    0 point
- Q    0 point
+* J    3 point
+*  9    2 point
+*  A    1 point
+*  10   1 point
+*  K    0 point
+*  Q    0 point
 
 
 The cards are  ordered as J>9>A>10>K>Q. Clearly this ordering is consistent with  the points as well. The total points of all the 48 cards together is 7x4x2=56 and that is the name of the game.
@@ -66,11 +66,12 @@ ends, an agreement on value and trump suit is reached. The partnership with the 
 
 The contract points for winning the game is as follows
 
-Bid Value  Bidding Team Wins   Bidding Team Loses
-28-39          1                    2
-40-47          2                    3
-48-55          3                    4
-56             4                    5
+| Bid Value | Bidding Team Wins  | Bidding Team Loses|
+|-----------|--------------------|-------------------|
+| 28-39     |     1              |      2            |    
+| 40-47     |     2              |      3            | 
+| 48-55     |     3              |      4            | 
+| 56        |     4              |      5            |
 
 The contract points are doubled and redoubled if the bids were such.
 
