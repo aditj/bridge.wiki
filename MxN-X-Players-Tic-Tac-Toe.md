@@ -1,1 +1,1 @@
-Tic Tac Toe for M x N Players for an arbitrary number of players.
+Tic Tac Toe for M x N Grid for an arbitrary number of players.
