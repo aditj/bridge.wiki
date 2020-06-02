@@ -54,6 +54,19 @@ could include
  + Registration of players 
 
 
+## More on the specific game
+
+(It is okay if you skip this section. The only thing you need to know is that there is a bidding phase and a playing phase. At the bidding phase, some decisions are made about the gameplay. During the playing phase, the game is played according to these decisions. The game finishes after a fixed number of moves and a winner is declared)
+
+The game we plan to develop is the game of 56. The game has many intricacies. We won't bother about this in our
+initial stage. Instead, we initially develop a skeletal game and modify it later. The rules of the skeletal game are as follows.
+
+1. Each player gets 8 cards from a 48 card deck
+
+2. There is one round of bidding. The highest bidder can choose the bid value and the trump.
+
+3. The starting player plays a card and other follow suit. Highest card wins the trick and gets the turn to play the next card. If the suit played is unavailable, the player can ruff with the trump.
+
 
 
 
