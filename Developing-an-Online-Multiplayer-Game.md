@@ -1,4 +1,4 @@
-# Objective
+# # # Objective
 
 For a developer with limited know-how of web technologies, the task of designing and deploying an online
 multiplayer game is fraught with challenges. There are many off-the-shelf technologies to assist her but it is precisely this plethora of choices that become a handicap. Here we try to document the development process so
@@ -67,8 +67,35 @@ initial stage. Instead, we initially develop a skeletal game and modify it later
 
 3. The starting player plays a card and other follow suit. Highest card wins the trick and gets the turn to play the next card. If the suit played is unavailable, the player can ruff with the trump.
 
+#  Developing the Game
 
+##  Browser side 
+Here we shall provide the details and mention the technologies we used to solve the issues at hand.
+First, let us look at the browser-side code.
 
+We need to accomplish the following via browser-side code
+
+1. The user interface for authenticating
+2. Game Arena for authenticated players
+3. Playing Board for a group of  players  with the  possible additional option of viewers
+The Playing board takes care of the following
+3.1 Receiving the player moves and communicates it to the server and updates the state.
+3.2 Checks for game completions
+4. The game statistics 
+
+##Server Side
+
+For all the requests generated from the browser side,
+the server must be written to take care of all those requests appropriately. 
+
+## Database
+
+As such we may not have much coding here as once the tables are set up properly, the server-side code basically accesses the database as per the various requests it receives.
+
+# Design challenges
+
+1. Where is the game data stored during the game? 
+  In the database or in the server-side code?
 
 
 
