@@ -79,8 +79,11 @@ We need to accomplish the following via browser-side code
 2. Game Arena for authenticated players
 3. Playing Board for a group of  players  with the  possible additional option of viewers
 The Playing board takes care of the following
+
 3.1 Receiving the player moves and communicates it to the server and updates the state.
+
 3.2 Checks for game completions
+
 4. The game statistics 
 
 ## Server Side
