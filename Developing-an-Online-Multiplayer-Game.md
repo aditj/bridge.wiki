@@ -83,7 +83,7 @@ The Playing board takes care of the following
 3.2 Checks for game completions
 4. The game statistics 
 
-##Server Side
+## Server Side
 
 For all the requests generated from the browser side,
 the server must be written to take care of all those requests appropriately. 
