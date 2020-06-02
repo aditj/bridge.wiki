@@ -105,3 +105,42 @@ As such we may not have much coding here as once the tables are set up properly,
 website for playing with a single command.
 
 
+## The Game Server
+
+
+The Game server is a program which runs on the "server" (the computer which hosts the game app). Its job is to store a representation of the game and keep updating it as the game progresses. We will use the
+boardgame.io framework to do this task. One may view this as follows. There is a **game object** that the server stores. Each move from the players' updates this object. 
+
+_Game Definition - boardgame.io's Game Object_
+_Setup_
+_Moves, Turns and Phases_
+_Gameplay_
+
+We describe the game object in the below paragraph.
+
+### Set  Up  (Stores the information at the start of the game
+
+The set up stores the following information
+#### Hand of each player
+#### Starting Player
+#### Points up till now
+
+
+### Moves, Turns and Phases
+
+Phase indicates if the phase of the game is the bidding phase or the playing phase.
+Further if it is the bidding phase the last_player_bid variable indicates the last player who has made a bid.
+An array stores all the previous bids starting from the first player
+
+In the playing phase the following information is kept.
+
+1. Number of tricks played.
+2. Hands of individual players after their plays
+2. Next player to play.
+
+After every trick, the next player is suitably altered. After 8 tricks the playing phase is ended and a winner is declared.
+In every turn the player can select one of her cards to play. Sanity check required if ensure that a player doesn't play out of turn.
+
+
+ 
+
