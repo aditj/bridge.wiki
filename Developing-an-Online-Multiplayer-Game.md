@@ -49,9 +49,9 @@ could include
 
  + Request to retrieve past information
 
-> Authentication of players
+ + Authentication of players
 
-> Registration of players 
+ + Registration of players 
 
 
 
