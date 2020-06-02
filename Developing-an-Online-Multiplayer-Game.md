@@ -101,6 +101,7 @@ As such we may not have much coding here as once the tables are set up properly,
 
 1. Where is the game data stored during the game? 
   In the database or in the server-side code?
-
+2. Try and design in such a manner that if the "variables" are set in config file, anyone can deploy a new 
+website for playing with a single command.
 
 
